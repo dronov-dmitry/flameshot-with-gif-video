@@ -30,10 +30,8 @@ jobs:
       fail-fast: false
       matrix:
         dist:
-          - os: macos-14
+          - os: macos-26
             arch: arm64
-          - os: macos-15-intel
-            arch: intel
 
     runs-on: ${{ matrix.dist.os }}
 
